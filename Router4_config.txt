@@ -1,0 +1,9 @@
+hostname Router4
+!
+interface GigabitEthernet0/0
+    ip address 192.168.4.1 255.255.255.0
+    no shutdown
+!
+vlan 40
+!
+end

@@ -1,0 +1,9 @@
+hostname Router3
+!
+interface GigabitEthernet0/0
+    ip address 192.168.3.1 255.255.255.0
+    no shutdown
+!
+vlan 30
+!
+end

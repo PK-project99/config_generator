@@ -1,0 +1,10 @@
+hostname {{ hostname }}
+!
+interface GigabitEthernet0/0
+    ip address {{ ip_address }} {{ subnet_mask }}
+    no shutdown
+!
+vlan {{ vlan }}
+!
+end
+
