@@ -35,6 +35,10 @@ vlan 10
 !
 end
 ```
+![Output](Screenshot.png)
+
+
+
 
 ## Files
 - `config_generator.py` — main script
